@@ -79,7 +79,7 @@
         <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
           <Image iconType="3" name="/konversisuhu/img/icons8-temperature-35.png"/>
         </Property>
-        <Property name="text" type="java.lang.String" value="KONVERENSI SUHU"/>
+        <Property name="text" type="java.lang.String" value="KONVERSI SUHU"/>
       </Properties>
     </Component>
     <Container class="javax.swing.JPanel" name="jPanel1">
@@ -201,7 +201,7 @@
         <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
           <Image iconType="3" name="/konversisuhu/img/icons8-back-and-forth-20.png"/>
         </Property>
-        <Property name="text" type="java.lang.String" value="Konverensi"/>
+        <Property name="text" type="java.lang.String" value="Konversi"/>
       </Properties>
       <Events>
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnKonversiActionPerformed"/>

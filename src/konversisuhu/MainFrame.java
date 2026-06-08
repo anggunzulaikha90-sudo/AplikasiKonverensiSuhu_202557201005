@@ -97,7 +97,7 @@ public class MainFrame extends javax.swing.JFrame {
         jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         jLabel1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/konversisuhu/img/icons8-temperature-35.png"))); // NOI18N
-        jLabel1.setText("KONVERENSI SUHU");
+        jLabel1.setText("KONVERSI SUHU");
 
         jPanel1.setBorder(javax.swing.BorderFactory.createTitledBorder("Satuan asal"));
 
@@ -166,7 +166,7 @@ public class MainFrame extends javax.swing.JFrame {
 
         btnKonversi.setBackground(new java.awt.Color(53, 94, 217));
         btnKonversi.setIcon(new javax.swing.ImageIcon(getClass().getResource("/konversisuhu/img/icons8-back-and-forth-20.png"))); // NOI18N
-        btnKonversi.setText("Konverensi");
+        btnKonversi.setText("Konversi");
         btnKonversi.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnKonversiActionPerformed(evt);
